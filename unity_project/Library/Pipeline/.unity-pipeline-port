@@ -1,0 +1,35 @@
+{
+  "pid": 13124,
+  "port": 7801,
+  "projectPath": "C:\\Juegos\\el-ultimo-brindis\\unity_project\\El Último Brindis",
+  "projectName": "El Último Brindis",
+  "unityVersion": "6000.4.2f1",
+  "mode": "editor",
+  "startedAt": "2026-12-31T16:58:19.7935552Z",
+  "lastHeartbeat": "2026-12-31T17:02:20.1573502Z",
+  "evalToken": "pg2tS/wKvdwQWQOkeIND34by9RI+ByNZngBXQRdTn1M=",
+  "info": "This editor has not been opened in automated mode and therefore could get stuck on modal dialogs. Human intervention may be required.",
+  "capabilities": [
+    "exec.argv",
+    "exec.commandLine",
+    "exec.commandTimeouts",
+    "instanceId.string",
+    "transport.pipelineProtocol",
+    "pipeline.terminal",
+    "tests.camelCase",
+    "operation.handle"
+  ],
+  "role": "main",
+  "instanceName": "Main Editor",
+  "vpId": null,
+  "endpoints": [
+    {
+      "type": "http",
+      "port": "7801"
+    },
+    {
+      "type": "pipeline",
+      "port": "65219"
+    }
+  ]
+}
